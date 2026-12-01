@@ -62,5 +62,6 @@
       "dependsOn": ["^build"]
     }
   },
-  "analytics": false
+  "analytics": false,
+  "nxCloudId": "6b0e12a45d4af01c97a5c8b4"
 }
